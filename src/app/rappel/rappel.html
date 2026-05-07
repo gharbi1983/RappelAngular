@@ -1,0 +1,35 @@
+<h1>User Form Component</h1>
+
+<div>
+
+  <label>Name:</label>
+  <br>
+
+  <input type="text" [(ngModel)]="name">
+
+</div>
+
+<br>
+
+<div>
+
+  <label>Email:</label>
+  <br>
+
+  <input type="email" [(ngModel)]="email">
+
+</div>
+
+<br>
+
+<button (click)="saveData()">
+  Save
+</button>
+
+<hr>
+
+<h2>Saved Data</h2>
+
+<p>Name: {{ savedName }}</p>
+
+<p>Email: {{ savedEmail }}</p>
