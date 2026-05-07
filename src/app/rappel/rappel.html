@@ -20,10 +20,24 @@
 
 </div>
 
-<br>
 
 <button (click)="saveData()">
   Save
+</button>
+<br><br>
+<div>
+<label>operand 1</label>
+<br>
+ <input type="number" [(ngModel)]="operand1">
+<br>
+<label>operand 2</label>
+<br>
+<input type="number" [(ngModel)]="operand2">
+
+</div>
+
+<button (click)="Somme()">
+Somme
 </button>
 
 <hr>
@@ -33,3 +47,5 @@
 <p>Name: {{ savedName }}</p>
 
 <p>Email: {{ savedEmail }}</p>
+
+<p>Resultat: {{ somme }}</p>

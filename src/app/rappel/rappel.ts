@@ -11,13 +11,21 @@ export class Rappel {
 
    name: string = '';
   email: string = '';
+  operand1:number=0;
+  operand2:number=0;
+
 
   savedName: string = '';
   savedEmail: string = '';
+  somme:number=0;
 
   saveData() {
 
-    this.savedName = this.name;
+    this.savedName = "bonjour Mr :"+this.name;
     this.savedEmail = this.email;
+  }
+
+  Somme(){
+    this.somme=this.operand1+this.operand2
   }
 }
