@@ -1,0 +1,17 @@
+<label>Nom</label><br>
+<input type="text" [(ngModel)]="nom"><br>
+<label>Prenom</label><br>
+<input type="text" [(ngModel)]="prenom"><br>
+<label>age</label><br>
+<input type="text" [(ngModel)]="age"><br>
+<label>email</label><br>
+<input type="email" [(ngModel)]="email"><br>
+<button (click)="afficher()">Afficher</button>
+<hr>
+<br>
+<h2 >Informations</h2>
+<p >{{ message }}</p>
+<p>Name: {{ affichNom}}</p>
+<p>prenom: {{ affichPrenom }}</p>
+<p>age: {{ affichAge }}</p>
+<p>email: {{ affichEmail }}</p>
